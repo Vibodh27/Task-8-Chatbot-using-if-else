@@ -1,8 +1,3 @@
-Here’s your **final combined `README.md`** — including both explanation and all **interview questions + answers** for future revision 👇
-
----
-
-````markdown
 # 🤖 Rule-Based Chatbot (Python)
 
 ## 📌 Objective
